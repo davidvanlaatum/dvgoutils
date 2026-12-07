@@ -75,6 +75,6 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version: 'stable'
-      - uses: go-gremlins/gremlins-action@v1
+      - uses: go-gremlins/gremlins-action@v2
         with:
           version: latest
